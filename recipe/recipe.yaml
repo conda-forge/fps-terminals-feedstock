@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.11.2"
+  version: "0.11.3"
 
 package:
   name: fps-terminals
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-terminals/fps_terminals-${{ version }}.tar.gz
-    sha256: 7001211d1fdd03eba6bb8fd0a4ab4afab79bf35fd1421de6561b12d33a99ed90
+    sha256: d40ecca9d9f500fa21a8e3dba0b35fc3549cbac877576e70923937351d22c43c
 
 build:
   number: 0
